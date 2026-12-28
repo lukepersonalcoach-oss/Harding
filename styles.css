@@ -1031,7 +1031,7 @@ button:focus-visible {
   position: relative;
 }
 .about-photo .frame {
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 1231 / 931; /* matches the full, uncropped lectern photo */
   background: var(--cream-dim);
   border: 1px solid var(--line);
   display: flex;
